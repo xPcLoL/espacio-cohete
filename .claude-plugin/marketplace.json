@@ -1,0 +1,13 @@
+{
+  "name": "espacio-cohete",
+  "owner": {
+    "name": "xPcLoL"
+  },
+  "plugins": [
+    {
+      "name": "espacio-cohete",
+      "source": "./",
+      "description": "Tema espacial animado con cohete al enviar"
+    }
+  ]
+}

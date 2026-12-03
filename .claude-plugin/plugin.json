@@ -1,0 +1,18 @@
+{
+  "name": "espacio-cohete",
+  "version": "1.0.0",
+  "description": "Tema espacial animado para Claude: la Tierra, la Luna, estrellas fugaces y un cohete que despega al enviar un mensaje",
+  "author": {
+    "name": "xPcLoL",
+    "url": "https://github.com/xPcLoL"
+  },
+  "repository": "https://github.com/xPcLoL/espacio-cohete",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "space",
+    "rocket",
+    "desktop"
+  ],
+  "types": "./types/index.d.ts"
+}
